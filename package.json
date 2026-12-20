@@ -4,7 +4,7 @@
   "description": "Ready - 自媒体 AI 工作台",
   "main": "./out/main/index.js",
   "author": "Ready Team",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "scripts": {
